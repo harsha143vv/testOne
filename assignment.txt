@@ -1,2 +1,3 @@
 this the first git assignment
 in the wipro training
+Now hotfix branch is used to fix the issue in master branch
